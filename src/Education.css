@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.education{
+    min-height:100vh;
+    width:100%;
+    padding:8rem 10% 4rem;
+    background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+
+/* Quote */
+
+.education section:first-child{
+    text-align:center;
+    margin-bottom:1rem;
+}
+
+.education section:first-child h1{
+    max-width:900px;
+    margin:auto;
+    color:#e2e8f0;
+    font-size:2rem;
+    line-height:3rem;
+    font-weight:400;
+}
+
+/* Cards */
+
+.education section:nth-child(2),
+.education section:nth-child(3){
+
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+
+    padding:2rem;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    transition:.4s;
+}
+
+.education section:nth-child(2):hover,
+.education section:nth-child(3):hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(56,189,248,.18);
+}
+
+/* Degree Title */
+
+.education h1{
+    color:#38bdf8;
+    font-size:2rem;
+    margin-bottom:.7rem;
+}
+
+/* Institution */
+
+.education h2{
+    color:white;
+    font-size:1.3rem;
+    font-weight:500;
+    margin-bottom:.5rem;
+}
+
+/* Year */
+
+.education h3{
+    display:inline-block;
+
+    background:#38bdf8;
+    color:#0f172a;
+
+    padding:.35rem 1rem;
+    border-radius:30px;
+
+    font-size:.9rem;
+    margin-bottom:1.5rem;
+}
+
+/* List */
+
+.education ul{
+    padding-left:1.4rem;
+}
+
+.education li{
+    color:#cbd5e1;
+    font-size:1rem;
+    line-height:2rem;
+}
+
+/* Project */
+
+.education dl{
+    margin-top:1.5rem;
+}
+
+.education dt{
+    color:#38bdf8;
+    font-weight:600;
+    margin-bottom:.5rem;
+}
+
+.education dd{
+    color:#e2e8f0;
+    line-height:1.8rem;
+    margin-left:1rem;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .education{
+        padding:7rem 6% 3rem;
+    }
+
+    .education section:first-child h1{
+        font-size:1.4rem;
+        line-height:2.2rem;
+    }
+
+    .education h1{
+        font-size:1.6rem;
+    }
+
+    .education h2{
+        font-size:1.1rem;
+    }
+
+    .education li{
+        font-size:.95rem;
+    }
+}

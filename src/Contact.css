@@ -1,0 +1,157 @@
+.contact {
+    margin-top: 80px;
+    min-height: 100vh;
+    background: #0f172a;
+    color: white;
+    padding: 60px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    color: #f8fafc;
+}
+
+.contact section {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* Left Card */
+
+.mydata {
+    flex: 1;
+    min-width: 320px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.mydata table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.mydata td {
+    padding: 32px 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    word-break: break-word;
+}
+
+.mydata td:first-child {
+    width: 110px;
+    font-weight: 600;
+    color: #38bdf8;
+}
+
+/* Right Form */
+
+.form {
+    flex: 1;
+    min-width: 320px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+    color: #94a3b8;
+}
+
+.form input:focus,
+.form textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+}
+
+.form textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.form button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.form button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+
+.contact footer {
+    text-align: center;
+    margin-top: 60px;
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .contact h1 {
+        font-size: 2rem;
+    }
+
+    .contact section {
+        flex-direction: column;
+    }
+
+    .mydata,
+    .form {
+        width: 100%;
+    }
+}
+
+.mydata a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.mydata a:hover {
+    text-decoration: underline;
+}

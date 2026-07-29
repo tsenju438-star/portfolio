@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.skills{
+    min-height:100vh;
+    width:100%;
+    padding:8rem 8% 4rem;
+    background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+
+    display:flex;
+    flex-direction:column;
+    gap:3rem;
+}
+
+/* Section Container */
+
+.tech,
+.tools{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+    gap:2rem;
+
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+
+    padding:2.5rem;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+}
+
+/* Heading */
+
+.tech h1,
+.tools h1{
+
+    grid-column:1/-1;
+
+    text-align:center;
+
+    color:#38bdf8;
+
+    font-size:2rem;
+
+    margin-bottom:1rem;
+
+    letter-spacing:1px;
+}
+
+/* Skill Card */
+
+.tech section,
+.tools section{
+
+    position:relative;
+
+    height:130px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    border-radius:18px;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    overflow:hidden;
+}
+
+.tech section:hover,
+.tools section:hover{
+
+    transform:translateY(-10px);
+
+    background:rgba(56,189,248,.1);
+
+    box-shadow:0 15px 30px rgba(56,189,248,.2);
+}
+
+/* Icon */
+
+.tech img,
+.tools img{
+
+    width:65px;
+    height:65px;
+
+    transition:.35s;
+}
+
+.tech section:hover img,
+.tools section:hover img{
+
+    transform:scale(1.15);
+}
+
+/* Hidden Technology Name */
+
+.tech h2,
+.tools h2{
+
+    position:absolute;
+
+    bottom:-35px;
+
+    color:white;
+
+    font-size:.9rem;
+
+    font-weight:500;
+
+    transition:.35s;
+
+    opacity:0;
+}
+
+/* Show on Hover */
+
+.tech section:hover h2,
+.tools section:hover h2{
+
+    bottom:12px;
+
+    opacity:1;
+}
+
+/* Move Icon Up */
+
+.tech section:hover img,
+.tools section:hover img{
+
+    transform:translateY(-18px) scale(1.1);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .skills{
+        padding:7rem 5% 3rem;
+    }
+
+    .tech,
+    .tools{
+        grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+        gap:1.2rem;
+    }
+
+    .tech section,
+    .tools section{
+        height:110px;
+    }
+
+    .tech img,
+    .tools img{
+        width:55px;
+        height:55px;
+    }
+
+    .tech h1,
+    .tools h1{
+        font-size:1.7rem;
+    }
+
+}

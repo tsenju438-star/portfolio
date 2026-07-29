@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.myjourney{
+    min-height:100vh;
+    padding:8rem 10%;
+    background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Intro */
+
+.myjourney > p:first-child{
+
+    width:min(850px,100%);
+
+    text-align:center;
+
+    color:#cbd5e1;
+
+    font-size:1.1rem;
+
+    line-height:2rem;
+
+    margin-bottom:4rem;
+}
+
+/* Timeline */
+
+.myjourney section{
+
+    position:relative;
+
+    width:min(700px,100%);
+
+    padding:1.8rem 2rem;
+
+    margin-bottom:2rem;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+    overflow:hidden;
+}
+
+/* Left Border */
+
+.myjourney section::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    top:0;
+
+    width:6px;
+    height:100%;
+
+    background:#38bdf8;
+}
+
+/* Glowing Dot */
+
+.myjourney section::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:-12px;
+    top:32px;
+
+    width:22px;
+    height:22px;
+
+    background:#38bdf8;
+
+    border-radius:50%;
+
+    box-shadow:
+    0 0 10px #38bdf8,
+    0 0 25px #38bdf8;
+}
+
+/* Hover */
+
+.myjourney section:hover{
+
+    transform:translateX(15px);
+
+    border-color:#38bdf8;
+
+    box-shadow:
+    0 15px 40px rgba(56,189,248,.2);
+}
+
+/* Year */
+
+.myjourney h2{
+
+    color:#38bdf8;
+
+    font-size:1.8rem;
+
+    margin-bottom:.8rem;
+}
+
+/* Description */
+
+.myjourney section p{
+
+    color:#e2e8f0;
+
+    line-height:1.8rem;
+}
+
+/* Ending Quote */
+
+.myjourney > p:last-child,p:first-child{
+
+    margin-top:3rem;
+
+    width:min(800px,100%);
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    font-style:italic;
+
+    line-height:2rem;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .myjourney{
+
+        padding:7rem 6%;
+    }
+
+    .myjourney section{
+
+        padding:1.5rem;
+    }
+
+    .myjourney h2{
+
+        font-size:1.5rem;
+    }
+
+}

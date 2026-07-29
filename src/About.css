@@ -1,0 +1,150 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#0f172a;
+}
+
+.about{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5rem;
+    padding:4rem 8%;
+    background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+}
+
+/* LEFT SIDE */
+
+.one{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.one img{
+    width:360px;
+    height:360px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    box-shadow:
+        0 0 25px rgba(56,189,248,.4),
+        0 0 60px rgba(59,130,246,.25);
+    transition:.4s;
+}
+
+.one img:hover{
+    transform:scale(1.05);
+}
+
+/* RIGHT SIDE */
+
+.container{
+    flex:1.3;
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+
+/* Quote Card */
+
+.two{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+    padding:2rem;
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+.two h1:first-child{
+    color:#e2e8f0;
+    font-size:1.2rem;
+    line-height:2rem;
+    font-weight:400;
+}
+
+.two h1:nth-child(2){
+    margin-top:2rem;
+    color:#38bdf8;
+    font-size:2.4rem;
+}
+
+.two h3{
+    color:#94a3b8;
+    margin-top:.5rem;
+    font-weight:500;
+    letter-spacing:1px;
+}
+
+/* Navigation Cards */
+
+.three{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:1.3rem;
+}
+
+.three a{
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    padding:1.3rem;
+    text-align:center;
+    border-radius:18px;
+    font-size:1rem;
+    font-weight:500;
+    transition:.35s;
+}
+
+.three a:hover{
+    background:#38bdf8;
+    color:#0f172a;
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(56,189,248,.45);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .about{
+        flex-direction:column;
+        text-align:center;
+        gap:3rem;
+    }
+
+    .one img{
+        width:260px;
+        height:260px;
+    }
+
+    .container{
+        width:100%;
+    }
+
+    .three{
+        grid-template-columns:1fr;
+    }
+
+    .two h1:first-child{
+        font-size:1rem;
+    }
+
+    .two h1:nth-child(2){
+        font-size:2rem;
+    }
+}
