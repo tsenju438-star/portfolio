@@ -17,7 +17,7 @@ let myrouter=createBrowserRouter([
     element:<Nav></Nav>,
     children:[
       {
-    path:"/home",
+    index:true,
     element:<Home></Home>
   },{
     path:"/about",
