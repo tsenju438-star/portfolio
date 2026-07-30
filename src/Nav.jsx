@@ -12,7 +12,7 @@ const Nav = () => {
           </section>
 
           <section>
-            <Link to={"/home"}>Home</Link>
+            <Link to={"/"}>Home</Link>
             <Link to={"about"}>About</Link>
             {/* <Link to={"/skills"}>Skills</Link> */}
             <Link to={"/projects"}>Projects</Link>
